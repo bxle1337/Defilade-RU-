@@ -1,7 +1,7 @@
 {
   "version": "0.1.4",
   "game_version": "0.1.277",
-  "url": "https://github.com/bxle1337/Defilade-RU-/releases/latest/download/defilade-ru-payload.zip",
+  "url": "https://github.com/bxle1337/Defilade-RU-/releases/latest/download/defilade-ru-payload-0.1.4.zip",
   "sha256": "a400f851da82b4cf526ff271ae6de4cd8806d6f3fb29e7a5b131b22449dc8e9f",
   "changelog": "- Добавлена кнопка проверки и установки обновлений в главном меню.\n- Обновление перевода устанавливается прямо из игры (проверка SHA-256 и резервная копия файлов).\n- Добавлен значок русского языка и уведомление о доступном обновлении."
 }
